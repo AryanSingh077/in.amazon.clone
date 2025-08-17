@@ -1,1 +1,1 @@
-# This is my first time uploading a project.
+# Amazon clone using Css and html.
