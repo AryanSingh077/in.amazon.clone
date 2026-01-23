@@ -5,13 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amazon.com. Spend less. Smile more.</title>
     <link rel="stylesheet" href="index.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
-    <link rel="icon" href="iconamazon.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <header>
+<header>
     <div class="navbar">
-        <div class="icons border">
+        <div class="nav-logo border">
             <div class="logo"></div>
         </div>
 
@@ -26,153 +25,131 @@
         <div class="nav-search">
             <select class="search-select">
                 <option>All</option>
-                <input placeholder="Search Amazon" class="search-input">
-                <div class="search-icon">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </div>
             </select>
-        </div>
-
-        <div class="nav-lang border">
-            <a href="#"><img src="flag.png" alt="flag" width="25px"></a>
-            <select class="lang-select">
-                <option>EN</option>
-            </select>     
+            <input placeholder="Search Amazon" class="search-input">
+            <div class="search-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
         </div>
 
         <div class="nav-signin border">
-            <div class="signin-bar">
-                <p class="signin">Hello, sign in</p>
-                <select class="signin-select">
-                <option>Account & Lists</option>
-            </select>
-            </div>
+            <p class="add-first">Hello, sign in</p>
+            <p class="nav-second">Account & Lists</p>
         </div>
 
         <div class="nav-orders border">
-            <div class="orders-bar">
-                <p class="orders">Returns</p>
-                <select class="orders-select">
-                    <option>& Orders</option>
-                </select>
-            </div>
+            <p class="add-first">Returns</p>
+            <p class="nav-second">& Orders</p>
         </div>
 
         <div class="nav-cart border">
-            <div class="cart-icon">
-                <i class="fa-duotone fa-solid fa-cart-shopping"></i>
+            <div class="cart-icon-container">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count">0</span>
             </div>
-            <p class="cart">Cart</p>
+            <span class="nav-second">Cart</span>
         </div>
     </div>
 
     <div class="panel">
-       <div class="panel-all border">
-        <i class="fa-solid fa-bars"></i>
-        <span>All</span>
-       </div>
-
-       <div class="panel-pro">
-        <a class="border">Today's Deal</a>
-        <a class="border">Registry</a>
-        <a class="border">Prime Video</a>
-        <a class="border">Gift Cards</a>
-        <a class="border">Customer Service</a>
-        <a class="border">Sell</a>
-       </div>
-
-       <div class="panel-deals border">
-        <a>Shop deals in Electronics</a>
-       </div>
+        <div class="panel-all border">
+            <i class="fa-solid fa-bars"></i> All
+        </div>
+        <div class="panel-ops">
+            <p class="border">Today's Deals</p>
+            <p class="border">Customer Service</p>
+            <p class="border">Registry</p>
+            <p class="border">Gift Cards</p>
+            <p class="border">Sell</p>
+        </div>
     </div>
-    </header>
-    
-    <div class="hero-section">
-            <div class="hero-msg">
-                <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery.<a>Click here to go to amazon.in</a></p>
-            </div>
+</header>
+
+<div class="hero-section">
+    <div class="hero-msg">
+        <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. <a href="#">Click here to go to amazon.in</a></p>
     </div>
-    
-    <div class="shop-section">
-        <div class="box1 box">
+</div>
+
+<div class="shop-section">
+    <div class="box">
+        <div class="box-content">
             <h2>Get your game on</h2>
-            <div class="box-images" style="background-image: url(box1.jpg);"></div>
-            <a class="shop-link">Shop Gaming</a>
+            <div class="box-images" style="background-image: url('box1.jpg');"></div>
+            <a href="#" class="shop-link">Shop Gaming</a>
         </div>
-        <div class="box2 box">
+    </div>
+    <div class="box">
+        <div class="box-content">
             <h2>Deals for every grade</h2>
-            <div class="box-images" style="background-image: url(box2.jpg);"></div>
-            <a class="shop-link">See all deals</a>
+            <div class="box-images" style="background-image: url('box2.jpg');"></div>
+            <a href="#" class="shop-link">See all deals</a>
         </div>
-        <div class="box3 box">
-            <h2>Shop for your home essentials</h2>
-            <div class="box-images" style="background-image: url(box3.jpg);"></div>
-            <a class="shop-link">Discover more in home</a>
+    </div>
+    <div class="box">
+        <div class="box-content">
+            <h2>Home essentials</h2>
+            <div class="box-images" style="background-image: url('box3.jpg');"></div>
+            <a href="#" class="shop-link">Discover more</a>
         </div>
-        <div class="box4 box">
-            <h2>Fashion trends you like</h2>
-            <div class="box-images" style="background-image: url(box4.jpg);"></div>
-            <a class="shop-link">Explore more</a>
+    </div>
+    <div class="box">
+        <div class="box-content">
+            <h2>Fashion trends</h2>
+            <div class="box-images" style="background-image: url('box4.jpg');"></div>
+            <a href="#" class="shop-link">Explore more</a>
         </div>
-        <div class="box5 box">
-            <h2>Top categories in Kitchen appliances</h2>
-            <div class="box-images" style="background-image: url(box5.jpg);"></div>
-            <a class="shop-link">Shop the latest from Home</a>
-        </div>
-        <div class="box6 box">
-            <h2>Save big on school essentials</h2>
-            <div class="box-images" style="background-image: url(box6.jpg);"></div>
-            <a class="shop-link">See more</a>
-        </div>
-        <div class="box7 box">
-            <h2>Shop Fashion for less</h2>
-            <div class="box-images" style="background-image: url(box7.jpg);"></div>
-            <a class="shop-link">See all deals</a>
-        </div>
-        <div class="box8 box">
-            <h2>Most-loved watches</h2>
-            <div class="box-images" style="background-image: url(box8.jpg);"></div>
-            <a class="shop-link">Discover more</a>
-        </div>
-    </div>  
+    </div>
+</div>
 
-    <footer>
-        <div class="foot-panel1">
-            Back to top
-        </div>
+<footer>
+    <div class="foot-panel1" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+        Back to top
+    </div>
 
-        <div class="foot-panel2">
-            <ul>
-                <h4>Amazon Music</h4>
-                <a>Stream millions of songs</a>
-            </ul>
-            <ul>
-                <h4>Amazon Ads</h4>
-                <a>Reach customers wherever they spend their time</a>
-            </ul>
-            <ul>
-                <h4>Amazon Web Service</h4>
-                <a>Scalable Cloud Computing Services</a>
-            </ul>
-            <ul>
-                <h4>Sell On Amazon</h4>
-                <a>Start a Selling Account</a>
-            </ul>
-        </div>
+    <div class="foot-panel2">
+        <ul>
+            <p>Get to Know Us</p>
+            <a href="#">Careers</a>
+            <a href="#">Blog</a>
+            <a href="#">About Amazon</a>
+            <a href="#">Investor Relations</a>
+        </ul>
+        <ul>
+            <p>Make Money with Us</p>
+            <a href="#">Sell on Amazon</a>
+            <a href="#">Supply to Amazon</a>
+            <a href="#">Become an Affiliate</a>
+            <a href="#">Advertise Your Products</a>
+        </ul>
+        <ul>
+            <p>Amazon Payment</p>
+            <a href="#">Amazon Business Card</a>
+            <a href="#">Shop with Points</a>
+            <a href="#">Reload Your Balance</a>
+            <a href="#">Currency Converter</a>
+        </ul>
+        <ul>
+            <p>Let Us Help You</p>
+            <a href="#">Your Account</a>
+            <a href="#">Your Orders</a>
+            <a href="#">Shipping Rates</a>
+            <a href="#">Help</a>
+        </ul>
+    </div>
 
-        <div class="foot-panel3">
-            <div class="foot3-logo"></div>
-        </div>
+    <div class="foot-panel3">
+        <div class="logo"></div>
+    </div>
 
-        <div class="foot-panel4">
-            <div class="pages">
-                <a>Conditions of Use</a>
-                <a>Privacy Notice</a>
-                <a>Consumer Health Data Privacy Disclosure</a>
-                <a>Your Ads your Choices</a>
-            </div>
-            <div class="copyright">© 1996-2025, Amazon.com, Inc. or its affiliates</div>
+    <div class="foot-panel4">
+        <div class="pages">
+            <a href="#">Conditions of Use</a>
+            <a href="#">Privacy Notice</a>
+            <a href="#">Your Ads Privacy Choices</a>
         </div>
-    </footer>
+        <div class="copyright">© 1996-2026, Amazon.com, Inc. or its affiliates</div>
+    </div>
+</footer>
 </body>
 </html>
