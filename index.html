@@ -8,6 +8,29 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <div id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+        <i class="fa-solid fa-user"></i> Hello, Sign In
+        <span id="close-sidebar">&times;</span>
+    </div>
+    <div class="sidebar-content">
+        <h3>Trending</h3>
+        <ul>
+            <li><a href="#">Best Sellers</a></li>
+            <li><a href="#">New Releases</a></li>
+            <li><a href="#">Movers and Shakers</a></li>
+        </ul>
+        <hr>
+        <h3>Digital Content & Devices</h3>
+        <ul>
+            <li><a href="#">Amazon Music</a></li>
+            <li><a href="#">Kindle E-readers</a></li>
+            <li><a href="#">Appstore</a></li>
+        </ul>
+    </div>
+</div>
+
+<div id="overlay"></div>
 <header>
     <div class="navbar">
         <div class="nav-logo border">
@@ -53,8 +76,10 @@
 
     <div class="panel">
         <div class="panel-all border">
-            <i class="fa-solid fa-bars"></i> All
-        </div>
+          <button id="open-sidebar" style="background: none; border: none; color: inherit; cursor: pointer; font-size: inherit; display: flex; align-items: center; gap: 5px;">
+                <i class="fa-solid fa-bars"></i> All
+         </button>
+    </div>
         <div class="panel-ops">
             <p class="border">Today's Deals</p>
             <p class="border">Customer Service</p>
@@ -151,5 +176,6 @@
         <div class="copyright">© 1996-2026, Amazon.com, Inc. or its affiliates</div>
     </div>
 </footer>
+<script src="index.js"></script>
 </body>
 </html>
