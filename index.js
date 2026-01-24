@@ -1,12 +1,11 @@
 const sidebar = document.getElementById('sidebar');
 const overlay = document.getElementById('overlay');
-const openBtn = document.querySelector('.panel-all'); // Select the "All" button
+const openBtn = document.querySelector('.panel-all');
 const closeBtn = document.getElementById('close-sidebar');
 
 function toggleSidebar() {
     sidebar.classList.toggle('active');
     overlay.classList.toggle('active');
-    // Prevent body scrolling when sidebar is open
     document.body.style.overflow = sidebar.classList.contains('active') ? 'hidden' : 'auto';
 }
 
